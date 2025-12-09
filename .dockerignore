@@ -1,0 +1,37 @@
+Dockerfile
+.dockerignore
+node_modules
+npm-debug.log
+README.md
+.next
+.git
+
+
+/node_modules
+npm-debug.log
+yarn-error.log
+
+# Build artifacts and caches
+.next/
+out/
+build/
+
+# IDE/Editor specific files
+.idea/
+.vscode/
+*.swp
+*.bak
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Git/Version Control
+.git
+.gitignore
+
+# Operating System generated files
+.DS_Store
+Thumbs.db
